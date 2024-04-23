@@ -6,7 +6,7 @@ Welcome to the CSSE4011-Uranus-Violet wiki!
 
 ## Yangyang Li
 
-![Team Photo](https://ibb.co/Cv83Kk2)
+![Team Photo](https://i.ibb.co/L6RXdL5/CSSE4011-Team.jpg)b.co/Cv83Kk2)
 
 # Project and Scenario Description
 
