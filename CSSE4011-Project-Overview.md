@@ -6,16 +6,18 @@ Milind Bordia
 
 Yangyang Li
 
-# Project Scenario
+# Project and Scenario Description
 
-# Project System Overview
+# Key Performance Indicators
 
-# DIKW Pyramid
-
-# System Integration
+# Sensor Integration
 
 # Wireless Network Communications
 
-# Key Performance Indicator
+# Algorithms schemes used
+
+# DIKW Pyramid
 
 # Equipment
+
+# Progress
