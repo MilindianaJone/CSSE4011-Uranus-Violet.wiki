@@ -2,9 +2,11 @@ Welcome to the CSSE4011-Uranus-Violet wiki!
 
 # Team Member List and Roles
 
-Milind Bordia
+## Milind Bordia
 
-Yangyang Li
+## Yangyang Li
+
+![Team Photo](https://ibb.co/Cv83Kk2)
 
 # Project and Scenario Description
 
@@ -14,7 +16,7 @@ Yangyang Li
 
 # Wireless Network Communications
 
-# Algorithms schemes used
+# Algorithms
 
 # DIKW Pyramid
 
