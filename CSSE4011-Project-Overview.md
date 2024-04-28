@@ -42,6 +42,8 @@ IR receiver - The receiver will be connected to the GPIO ports of the M5Core2. I
 # Wireless Network Communications
 
 # Algorithms
+* Hamming encryption and decryption
+* CRC encryption and decryption (possible)
 
 # DIKW Pyramid
 
@@ -53,4 +55,4 @@ IR receiver - The receiver will be connected to the GPIO ports of the M5Core2. I
 * 1 IR receiver
 
 # Progress
-A simple GUI has been developed which can control the capturing of an image. The
+A simple GUI has been developed which can control the capturing of an image. The GUI can print the raw image data.
