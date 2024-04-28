@@ -10,6 +10,10 @@ The following image is a hardware block diagram showing the flow of data through
 
 ![](https://github.com/MilindianaJone/CSSE4011-Uranus-Violet/blob/main/media/block-diagram.png)
 
+## Software Overview
+
+![](https://github.com/MilindianaJone/CSSE4011-Uranus-Violet/blob/main/media/PC_GUI_Flowchart.png)
+
 # Team Member List and Roles
 
 ## Yangyang Li and Milind Bordia
