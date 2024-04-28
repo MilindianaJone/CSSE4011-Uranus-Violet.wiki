@@ -8,7 +8,7 @@ Project Description: A serial camera connected to a nRF52DK board will be used t
 
 The following image is a hardware block diagram showing the flow of data through various hardware and their connections.
 
-![](https://github.com/MilindianaJone/CSSE4011-Uranus-Violet/blob/main/block-diagram.png)
+![](https://github.com/MilindianaJone/CSSE4011-Uranus-Violet/blob/main/media/block-diagram.png)
 
 # Team Member List and Roles
 
