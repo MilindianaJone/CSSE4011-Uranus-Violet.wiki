@@ -12,13 +12,23 @@ The following image is a hardware block diagram showing the flow of data through
 
 ## Software Overview
 
+Below are flowcharts for the three different platforms which require programming, the PC GUI, nRF52DK board and M5Core. For all flowcharts, **Y** represents yes and **N** represents no. The `ir_transmit_init()` initialises both the IR transmitter and UART for nRF52DK, and `ir_receive_init()` initialises both the IR receiver and M5 Core device.
+
 ![](https://github.com/MilindianaJone/CSSE4011-Uranus-Violet/blob/main/media/PC_GUI_Flowchart.png)
+
+![](https://github.com/MilindianaJone/CSSE4011-Uranus-Violet/blob/main/media/IR_Transmit_Flowchart.png)
+
+![](https://github.com/MilindianaJone/CSSE4011-Uranus-Violet/blob/main/media/IR_Receive_Flowchart.png)
 
 # Team Member List and Roles
 
 ## Yangyang Li and Milind Bordia
 
-Yangyang is responsible for programming the M5Core2 using Zephyr. He is also responsible for ensuring that the image can be received at the 5m distance. Milind is responsible for programming the nRF52DK board. He will ensure that the board can take an image from the serial camera and that the IR transmitter can successfully transmit the processed data. They will both work together to establish a communication protocol which will be implemented on both boards. This protocol will include error checking and will be decided as the project progresses
+Yangyang is responsible for programming the M5Core2 using Zephyr. He is also responsible for ensuring that the image can be received at the 5m distance. He will also be responsible for making the GUI from the PC to the nRF52DK board. He has experience with the M5 Core and making a python GUI from previous pracs.
+
+Milind is responsible for programming the nRF52DK board. He will ensure that the board can take an image from the serial camera and that the IR transmitter can successfully transmit the processed data. He has experience with the nRF52DK board from previous pracs.
+
+They will both work together to establish a communication protocol which will be implemented on both boards. This protocol will include error checking and will be decided as the project progresses
 
 <p align="center">
   <img width="300" src="https://i.ibb.co/L6RXdL5/CSSE4011-Team.jpg">
