@@ -53,6 +53,7 @@ IR receiver - The receiver will be connected to the GPIO ports of the M5Core2. I
 * 1 Serial Camera
 * 1 IR transmitter
 * 1 IR receiver
+* Jumper Cables
 
 # Progress
 A simple GUI has been developed which can control the capturing of an image. The GUI can print the raw image data.
