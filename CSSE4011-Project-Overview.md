@@ -46,5 +46,11 @@ IR receiver - The receiver will be connected to the GPIO ports of the M5Core2. I
 # DIKW Pyramid
 
 # Equipment
+* 1 nRF52DK board
+* 1 M5Core2
+* 1 Serial Camera
+* 1 IR transmitter
+* 1 IR receiver
 
 # Progress
+A simple GUI has been developed which can control the capturing of an image. The
