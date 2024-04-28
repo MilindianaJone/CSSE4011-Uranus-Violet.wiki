@@ -29,7 +29,15 @@ Yangyang is responsible for programming the M5Core2 using Zephyr. He is also res
 4. Protocol Overhead: Measures the amount of additional data transmitted along with the image data such as hamming bits or parity bits. This KPI assesses the efficiency of the communication protocol and the effect of additional data.
 5. Error Rate: Measures the frequency of transmission errors encountered during the communication process such as bit errors or timing errors. This KPI assesses the reliability of the communication system and the hardware setup.
 
-# Sensor Integration
+# System Integration
+
+Sensors:
+
+Serial Camera - The camera is connected to the nRF52DK board via a serial line. The camera will transmit raw image information using UART and will be connected via jumper cables. The capturing of images will be controlled via a PC GUI.
+
+IR transmitter (technically not a sensor) - The transmitter is connected to the nRF52DK board. The board will communicate to the transmitter with UART and will be connected via jumper cables. The nRF52DK will provide data encrypted with a hamming code. This will increase the robustness of the image transmission as bit errors can be detected and rectified on the receiver end. 
+
+IR receiver - The receiver will be connected to the GPIO ports of the M5Core2. It will communicate to the M5Core2 via UART. The encrypted data provided by the IR receiver will be decrypted by code on the M5Core2. This processed data can then be used to display the image.
 
 # Wireless Network Communications
 
