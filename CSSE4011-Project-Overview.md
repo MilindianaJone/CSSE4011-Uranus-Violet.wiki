@@ -31,7 +31,7 @@ Yangyang is responsible for programming the M5Core2 using Zephyr. He is also res
 
 # System Integration
 
-Sensors:
+## Sensors:
 
 Serial Camera - The camera is connected to the nRF52DK board via a serial line. The camera will transmit raw image information using UART and will be connected via jumper cables. The capturing of images will be controlled via a PC GUI.
 
@@ -46,6 +46,11 @@ IR receiver - The receiver will be connected to the GPIO ports of the M5Core2. I
 * CRC encryption and decryption (possible)
 
 # DIKW Pyramid
+The IR image transmission system can be useful when data must be transferred wirelessly, at a low latency and securely. This system may be used as part of a larger surveillance system. Using IR transmitters and receivers to communicate an image can provide the additional security of ensuring that the data is not exposed to outsiders. Unlike WiFi or Bluetooth, the data is only available in direct line of sight and cannot pass through walls. 
+
+The following DIKW pyramid outlines the possible contributions of the IR image transmission system to surveillance applications:
+![4010dikw drawio](https://github.com/MilindianaJone/CSSE4011-Uranus-Violet/assets/167830538/aaf84fad-5cef-4048-ac08-67ff584c3f47)
+
 
 # Equipment
 * 1 nRF52DK board
