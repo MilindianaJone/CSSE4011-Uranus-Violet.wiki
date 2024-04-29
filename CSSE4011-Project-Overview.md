@@ -70,7 +70,17 @@ Logical ‘1’ starts with a 562.5 µs long HIGH pulse of 38 kHz IR followed by
 
 ![](https://www.circuitbasics.com/wp-content/uploads/2017/05/Arduino-IR-Remote-Receiver-Tutorial-NEC-Protocol.png)
 
-The IR transmitter will need to send unique codes dependent on the image sent for the receiver to decode. 
+The IR transmitter will need to send unique codes dependent on the image sent for the receiver to decode. These codes will be in the form of hexadecimal values representing the colour of each pixel in the provided image. Each image has dimensions 320x240, which means a total of 320x240x3=230,400 bytes per image need to be transmitted. 
+
+## UART Transmission Protocol
+
+The UART transmission between the PC GUI and nRF52DK board will be similar to previous practicals. However, the type provided will be of 0x03, which is specific to an image. This means bytes to describe the length aren't required.
+
+| Preamble | Type | Data Field |
+|----------|----------|----------|
+| 8 bits  | 8 bits  | 230,400 bytes |
+| 0xAA  | 0x03 - Request  | Data bytes of Image |
+
 
 # Algorithms
 * Hamming encryption and decryption
