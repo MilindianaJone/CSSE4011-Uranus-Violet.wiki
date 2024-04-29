@@ -72,6 +72,17 @@ Logical ‘1’ starts with a 562.5 µs long HIGH pulse of 38 kHz IR followed by
 
 The IR transmitter will need to send unique codes dependent on the image sent for the receiver to decode. These codes will be in the form of hexadecimal values representing the colour of each pixel in the provided image. Each image has dimensions 320x240, which means a total of 320x240x3=230,400 bytes per image need to be transmitted. 
 
+![](https://github.com/MilindianaJone/CSSE4011-Uranus-Violet/blob/main/media/Wireless_Network_Message_Protocol.png)
+
+## MQTT
+
+MQTT has been chosen to communicate between the base node and the receiver image node. This is to add a layer of security to the device, by making it password protected. The messages will be in a JSON format.
+
+MQTT Host (Broker): csse4011-iot.zones.eait.uq.edu.au
+
+The base node will send a username and encrypted password, in the format of `{"username": "studentID", "password": "8sh3jbak3"}`. The receiver node will decrypt the password for the username and return to the base node if the user was successful in joining: `{"username": "studentID", "success": "yes"}`.
+
+
 ## UART Transmission Protocol
 
 The UART transmission between the PC GUI and nRF52DK board will be similar to previous practicals. However, the type provided will be of 0x03, which is specific to an image. This means bytes to describe the length aren't required.
