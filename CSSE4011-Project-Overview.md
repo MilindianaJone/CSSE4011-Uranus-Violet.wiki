@@ -93,6 +93,8 @@ The following DIKW pyramid outlines the possible contributions of the IR image t
 * 1 IR receiver
 * Jumper Cables
 
+IR Equipment examples [here](https://www.aliexpress.com/item/1005006579186171.html?algo_pvid=7ab2640f-1ef7-4c30-9eaa-5647f9d7f825&algo_exp_id=7ab2640f-1ef7-4c30-9eaa-5647f9d7f825-33&pdp_npi=4@dis!AUD!6.31!2.07!!!29.08!9.54!@2101fb0f17138711273112826e7d4e!12000037719432381!sea!AU!2237604572!&curPageLogUid=AsaaTGi0STob&utparam-url=scene:search%7Cquery_from:#nav-specification).
+
 # Progress
 A simple GUI has been developed which can control the capturing of an image. The GUI can print the raw image data.
 
