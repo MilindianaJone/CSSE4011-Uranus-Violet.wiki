@@ -95,3 +95,6 @@ The following DIKW pyramid outlines the possible contributions of the IR image t
 
 # Progress
 A simple GUI has been developed which can control the capturing of an image. The GUI can print the raw image data.
+
+# References
+Circuit Basics. _How to set up an IR Remote and Receiver on an Arduino_. Retrieved from https://www.circuitbasics.com/arduino-ir-remote-receiver-tutorial/#:~:text=The%20receiver%20diode%20detects%20all,sending%20it%20to%20a%20microcontroller.
