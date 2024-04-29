@@ -55,6 +55,23 @@ IR receiver - The receiver will be connected to the GPIO ports of the M5Core2. I
 
 # Wireless Network Communications
 
+With one transmitter and one receiver in your setup, the network topology would be a simple point-to-point topology. This means that communication occurs directly between the transmitter and the receiver.
+
+In this topology:
+
+* The transmitter is responsible for sending data.
+* The receiver is responsible for receiving data.
+
+## IR Transmission Protocols
+
+The pattern in which the modulated IR signal is converted to binary is defined by a transmission protocol. There are many IR transmission protocols. The NEC protocol is also the most common type in Arduino projects.
+
+Logical ‘1’ starts with a 562.5 µs long HIGH pulse of 38 kHz IR followed by a 1,687.5 µs long LOW pulse. Logical ‘0’ is transmitted with a 562.5 µs long HIGH pulse followed by a 562.5 µs long LOW pulse:
+
+![](https://www.circuitbasics.com/wp-content/uploads/2017/05/Arduino-IR-Remote-Receiver-Tutorial-NEC-Protocol.png)
+
+The IR transmitter will need to send unique codes dependent on the image sent for the receiver to decode. 
+
 # Algorithms
 * Hamming encryption and decryption
 * CRC encryption and decryption (possible)
