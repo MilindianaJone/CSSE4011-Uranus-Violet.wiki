@@ -94,6 +94,7 @@ The UART transmission between the PC GUI and nRF52DK board will be similar to pr
 
 
 # Algorithms
+* Blockchain for IoT to secure connection between M5Core and Base Node (nRF52DK)
 * Hamming encryption and decryption
 * CRC encryption and decryption (possible)
 
