@@ -72,7 +72,7 @@ Logical ‘1’ starts with a 562.5 µs long HIGH pulse of 38 kHz IR followed by
 
 The IR transmitter will need to send unique codes dependent on the image sent for the receiver to decode. These codes will be in the form of hexadecimal values representing the colour of each pixel in the provided image. Each image has dimensions 320x240, which means a total of 320x240x3=230,400 bytes per image need to be transmitted. 
 
-![](https://github.com/MilindianaJone/CSSE4011-Uranus-Violet/blob/main/media/Wireless_Network_Message_Protocol.png)
+![](https://github.com/MilindianaJone/CSSE4011-Uranus-Violet/blob/main/media/Wireless_Network_Message_Protocol_Updated.png)
 
 ## MQTT
 
