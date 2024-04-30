@@ -26,7 +26,7 @@ Below are flowcharts for the three different platforms which require programming
 
 Yangyang is responsible for programming the M5Core2 using Zephyr. He is also responsible for ensuring that the image can be received at the 5m distance. He will also be responsible for making the GUI from the PC to the nRF52DK board. He has experience with the M5 Core and making a python GUI from previous pracs.
 
-Milind is responsible for programming the nRF52DK board. He will ensure that the board can take an image from the serial camera and that the IR transmitter can successfully transmit the processed data. He has experience with the nRF52DK board from previous pracs.
+Milind is responsible for programming the nRF52DK board. He will ensure that the board can take an image from the serial camera and that the IR transmitter can successfully transmit the processed data. He will also work on the password protection between the transmitter and receiver. He has experience with the nRF52DK board from previous pracs. 
 
 They will both work together to establish a communication protocol which will be implemented on both boards. This protocol will include error checking and will be decided as the project progresses
 
