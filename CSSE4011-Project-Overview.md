@@ -123,6 +123,7 @@ A simple GUI has been developed which can control the capturing of an image. The
 However, the IR requires a minimum of 3.3V, which the GPIO from the nRF does not provide, and so we used the MOSFET as mentioned in Edstem post #227. However, this MOSFET was unable to drive the PWM signal effectively, as it hovers around 4.5V with no clear PWM. 
 We deduced that the signal must be too fast for the MOSFET to effectively drive the signal. We've tried multiple different options, including different battery sources and different MOSFETs but the results are always the same.
 
+
 18/05: The decision was made to swap the base node to an Arduino Uno. This is because the Uno can power the IR, as it can provide a PWM output at 5v which the IR transmitter can actually transmit. We are using an Arduino only for the purpose of image capture and sending. We are still using Zephyr to program the M5Core module to receive the image.
 
 19/05: Image transmission is successful with us being able to recognise the image transmitted over IR. We have deduced that the environment for the transmission is critical to the accuracy of the received data. The exchange must happen indoors and away from any IR noise such as the sun. MQTT has also been implemented. The receiver node (M5core2) will send a message via MQTT which the sending node (arduino) will pick up. This message is a confirmation that the image has been successfully received. 
