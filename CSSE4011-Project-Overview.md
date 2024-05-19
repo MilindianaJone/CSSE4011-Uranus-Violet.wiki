@@ -41,7 +41,7 @@ They will both work together to establish a communication protocol which will be
 2. Transmission Distance: Measures the maximum distance from which the image can be transmitted successfully (~90% accuracy). This KPI assesses the practical range of the transmitter and receiver system and its ability to maintain reliable transmission over distance.
 3. Transmission Time: Measures the time taken to complete the transmission of a single image from the nRF52DK to the M5Core2. This KPI assesses the efficiency of the communication protocol and how viable/practical the transmission method is.
 4. Protocol Overhead: Measures the amount of additional data transmitted along with the image data such as hamming bits or parity bits. This KPI assesses the efficiency of the communication protocol and the effect of additional data.
-5. Error Rate: Measures the frequency of transmission errors encountered during the communication process such as bit errors or timing errors. This KPI assesses the reliability of the communication system and the hardware setup.
+5. Image Quality: Measures the dimensions of the image sent and also the bits/pixel. This KPI assesses the final quality of the image and directly reflects what the user will see.
 
 # System Integration
 
@@ -119,6 +119,14 @@ IR Equipment examples [here](https://www.aliexpress.com/item/1005006579186171.ht
 
 # Progress
 A simple GUI has been developed which can control the capturing of an image. The GUI can print the raw image data.
+
+16/05: The IR transmitter was tested with the provided NRF board. The PWM directly from the nRF52 board worked correctly, as the voltage oscillated between 0 and 3V, with a frequency of 38kHz as required for the IR to function. 
+However, the IR requires a minimum of 3.3V, which the GPIO from the nRF does not provide, and so we used the MOSFET as mentioned in Edstem post #227. However, this MOSFET was unable to drive the PWM signal effectively, as it hovers around 4.5V with no clear PWM. 
+We deduced that the signal must be too fast for the MOSFET to effectively drive the signal. We've tried multiple different options, including different battery sources and different MOSFETs but the results are always the same.
+
+18/05: The decision was made to swap the base node to an Arduino Uno. This is because the Uno can power the IR, as it can provide a PWM output at 5v which the IR transmitter can actually transmit. We are using an Arduino only for the purpose of image capture and sending. We are still using Zephyr to program the M5Core module to receive the image.
+
+19/05: Image transmission is successful with us being able to recognise the image transmitted over IR. We have deduced that the environment for the transmission is critical to the accuracy of the received data. The exchange must happen indoors and away from any IR noise such as the sun. MQTT has also been implemented. The receiver node (M5core2) will send a message via MQTT which the sending node (arduino) will pick up. This message is a confirmation that the image has been successfully received. 
 
 # References
 Circuit Basics. _How to set up an IR Remote and Receiver on an Arduino_. Retrieved from https://www.circuitbasics.com/arduino-ir-remote-receiver-tutorial/#:~:text=The%20receiver%20diode%20detects%20all,sending%20it%20to%20a%20microcontroller.
