@@ -94,9 +94,8 @@ The UART transmission between the PC GUI and nRF52DK board will be similar to pr
 
 
 # Algorithms
-* Blockchain for IoT to secure connection between M5Core and Base Node (nRF52DK)
-* Hamming encryption and decryption
-* CRC encryption and decryption (possible)
+* NEC IR algorithm for sending and receiving
+* Special message detection for signaling new-lines
 
 # DIKW Pyramid
 The IR image transmission system can be useful when data must be transferred wirelessly, at a low latency and securely. This system may be used as part of a larger surveillance system. Using IR transmitters and receivers to communicate an image can provide the additional security of ensuring that the data is not exposed to outsiders. Unlike WiFi or Bluetooth, the data is only available in direct line of sight and cannot pass through walls. 
