@@ -135,5 +135,7 @@ PWM signal from MOSFET:
 
 19/05: Image transmission is successful with us being able to recognise the image transmitted over IR. We have deduced that the environment for the transmission is critical to the accuracy of the received data. The exchange must happen indoors and away from any IR noise such as the sun. MQTT has also been implemented. The receiver node (M5core2) will send a message via MQTT which the sending node (arduino) will pick up. This message is a confirmation that the image has been successfully received. 
 
+![](https://github.com/MilindianaJone/CSSE4011-Uranus-Violet/blob/main/media/IR_Transmission.jpg)
+
 # References
 Circuit Basics. _How to set up an IR Remote and Receiver on an Arduino_. Retrieved from https://www.circuitbasics.com/arduino-ir-remote-receiver-tutorial/#:~:text=The%20receiver%20diode%20detects%20all,sending%20it%20to%20a%20microcontroller.
